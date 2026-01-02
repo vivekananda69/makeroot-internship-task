@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="100mm"
+   height="100mm"
+   viewBox="0 0 100 100"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)"
+   sodipodi:docname="makeroot_w5.svg"
+   inkscape:export-filename="C:\Users\vishn\Documents\professor_plain.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata66">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.93595299"
+     inkscape:cx="82.803304"
+     inkscape:cy="186.9752"
+     inkscape:window-width="1366"
+     inkscape:window-height="699"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g2444"
+     inkscape:snap-center="true"
+     inkscape:document-rotation="0"
+     inkscape:snap-bbox="false" />
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       id="third">
+      <stop
+         style="stop-color:#219ebc;stop-opacity:1"
+         offset="0"
+         id="stop2893" />
+      <stop
+         style="stop-color:#023047;stop-opacity:1"
+         offset="1"
+         id="stop2895" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="second">
+      <stop
+         style="stop-color:#219ebc;stop-opacity:1"
+         offset="0"
+         id="stop2095" />
+      <stop
+         style="stop-color:#fb8500;stop-opacity:1"
+         offset="1"
+         id="stop2097" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="first">
+      <stop
+         style="stop-color:#fb8500;stop-opacity:1"
+         offset="0"
+         id="stop1851" />
+      <stop
+         style="stop-color:#023047;stop-opacity:1"
+         offset="1"
+         id="stop1853" />
+    </linearGradient>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Lend"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path17237" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Tail"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Tail"
+       inkscape:isstock="true">
+      <g
+         transform="scale(-1.2)"
+         id="g17282">
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M -3.8048674,-3.9585227 0.54352094,0"
+           id="path17270" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M -1.2866832,-3.9585227 3.0617053,0"
+           id="path17272" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M 1.3053582,-3.9585227 5.6537466,0"
+           id="path17274" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M -3.8048674,4.1775838 0.54352094,0.21974226"
+           id="path17276" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M -1.2866832,4.1775838 3.0617053,0.21974226"
+           id="path17278" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.8;stroke-linecap:round"
+           d="M 1.3053582,4.1775838 5.6537466,0.21974226"
+           id="path17280" />
+      </g>
+    </marker>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient8639"
+       x1="71.219208"
+       y1="105.16287"
+       x2="88.539711"
+       y2="95.162872"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient9171"
+       x1="71.219208"
+       y1="105.16287"
+       x2="71.219208"
+       y2="125.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient9779"
+       x1="71.219208"
+       y1="125.16287"
+       x2="71.219208"
+       y2="145.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient10223"
+       x1="88.539726"
+       y1="155.16287"
+       x2="71.219208"
+       y2="145.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient10519"
+       x1="88.539726"
+       y1="155.16287"
+       x2="105.86025"
+       y2="165.16289"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient10527"
+       x1="105.86025"
+       y1="165.16289"
+       x2="123.18075"
+       y2="155.16289"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient10587"
+       x1="123.18075"
+       y1="135.16289"
+       x2="123.18075"
+       y2="155.16289"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient11033"
+       x1="123.18075"
+       y1="135.16289"
+       x2="105.86023"
+       y2="125.16288"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient11611"
+       x1="105.86023"
+       y1="125.16288"
+       x2="88.539711"
+       y2="115.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient11811"
+       x1="71.219208"
+       y1="125.16287"
+       x2="88.539711"
+       y2="115.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient11819"
+       x1="71.219208"
+       y1="125.16287"
+       x2="53.898705"
+       y2="135.16286"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient12147"
+       x1="53.898705"
+       y1="135.16286"
+       x2="53.898705"
+       y2="155.16286"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient12363"
+       x1="71.219223"
+       y1="165.16287"
+       x2="53.898705"
+       y2="155.16286"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient12593"
+       x1="71.219223"
+       y1="165.16287"
+       x2="88.539726"
+       y2="155.16287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient12601"
+       x1="88.539726"
+       y1="155.16289"
+       x2="105.86023"
+       y2="145.16289"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#second"
+       id="linearGradient12937"
+       x1="105.86023"
+       y1="125.16288"
+       x2="105.86023"
+       y2="105.16288"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#first"
+       id="linearGradient12945"
+       x1="105.86023"
+       y1="105.16288"
+       x2="88.539711"
+       y2="95.162872"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#third"
+       id="linearGradient2899"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.326023,0,0,1.3124227,-66.984763,-120.6884)"
+       x1="105.86023"
+       y1="125.16288"
+       x2="105.86023"
+       y2="145.16289" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g2444"
+       transform="translate(-0.42094951,-0.1403165)">
+      <path
+         style="fill:none;stroke:url(#linearGradient8639);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453547,17.329746 50.420928,4.2055216"
+         id="path6156-5"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient9171);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453547,17.329746 V 43.578204"
+         id="path6156-8"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient9779);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453547,43.578204 V 69.826638"
+         id="path6156-4"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient10223);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 50.420956,82.950863 27.453547,69.826638"
+         id="path6156-0-57"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient10519);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 73.388356,96.075106 50.420956,82.950882"
+         id="path6156-0-9"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient10527);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 73.388356,96.075106 96.355739,82.950891"
+         id="path6156-5-33"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient10587);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 96.355739,56.702442 V 82.950891"
+         id="path6156-40"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient11033);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 96.355739,56.702442 73.388335,43.578204"
+         id="path6156-0-2"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient11611);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 73.388335,43.578204 50.420928,30.45397"
+         id="path6156-0-58"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient11811);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453547,43.578204 50.420928,30.45397"
+         id="path6156-5-23"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient11819);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 4.4861546,56.702395 27.453547,43.578204"
+         id="path6156-5-0"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12147);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 4.4861546,56.702395 V 82.950863"
+         id="path6156-1"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12363);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453557,96.075089 4.4861546,82.950863"
+         id="path6156-0-4"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12593);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 27.453557,96.075089 50.420956,82.950882"
+         id="path6156-5-7"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12601);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 50.420956,82.950863 73.388335,69.826656"
+         id="path6156-5-02"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;fill-opacity:1;stroke:url(#linearGradient2899);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 73.388335,43.578204 V 69.826656"
+         id="path6156-2"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12937);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 73.388335,17.329754 v 26.24845"
+         id="path6156-83"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+      <path
+         style="fill:none;stroke:url(#linearGradient12945);stroke-width:8;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="M 73.388335,17.329754 50.420928,4.2055216"
+         id="path6156-0"
+         inkscape:export-filename="/home/tonystark/Documents/professor_professor.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
+    </g>
+  </g>
+</svg>
